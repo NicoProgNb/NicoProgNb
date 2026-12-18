@@ -28,4 +28,4 @@ Une **alternance dès septembre 2027** pour valider mon titre **RNCP niveau 6**,
 ## 📫 Me contacter
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-10213A?style=for-the-badge&logo=linkedin&logoColor=3FB8AF)](https://www.linkedin.com/in/nicolas-bernabé-2694b0100/)
-[![Email](https://img.shields.io/badge/Email-10213A?style=for-the-badge&logo=gmail&logoColor=F2A93B)](mailto:nicoprognb@mail.com)
+[![Email](https://img.shields.io/badge/Email-10213A?style=for-the-badge&logo=gmail&logoColor=F2A93B)](mailto:nicoprognb@gmail.com)
